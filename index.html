@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yash Tayade - Full Stack & AI Developer Portfolio">
+    <meta name="keywords" content="Full Stack Developer, AI Engineer, Machine Learning, React, Python, FastAPI, Portfolio, Yash Tayade">
+    <meta name="author" content="Yash Tayade">
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Yash Tayade — Full Stack & AI Developer">
+    <meta property="og:description" content="Final Year B.Tech Student | Full Stack & AI/ML Developer | Building scalable web applications and intelligent systems">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yashtayade.com">
+    <meta property="og:image" content="profile photo.jpeg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yash Tayade — Full Stack & AI Developer">
+    <meta name="twitter:description" content="Final Year B.Tech Student | Full Stack & AI/ML Developer">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <title>Yash Tayade — Full Stack & AI Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Particles.js for animated background -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">YT</div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">YT //</div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#looking-for" class="nav-link">Opportunities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle dark/light mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js"></div>
+        <div class="hero-container">
+            <div class="hero-content-wrapper">
+                <div class="hero-image-container">
+                    <!-- Replace 'profile.jpg' with your actual image filename in the same folder -->
+                    <img src="profile photo.jpeg" alt="Yash Tayade" class="profile-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="profile-image-placeholder" style="display:none;">
+                        <span class="initials">YT</span>
+                    </div>
+                </div>
+                <div class="hero-text-content">
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        Available for Opportunities
+                    </div>
+                    <h1 class="hero-name">Yash Tayade</h1>
+                    <p class="hero-title">Full Stack & AI Developer · Pune, Maharashtra</p>
+                    <p class="hero-subtitle">Final Year B.Tech Computer Engineering | Graduating May 2027</p>
+                    <div class="hero-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">React.js</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">REST APIs</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary">View Projects</a>
+                        <a href="#contact" class="btn-secondary">Hire Me</a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="https://github.com/Yashtayade0" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yashtayade/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:yashtayade09.official@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+917249884061" aria-label="Phone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <span class="section-label">Profile</span>
+            </div>
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <div class="about-intro">
+                    <div class="career-objective">
+                        <h3 class="objective-title">🎯 Career Objective</h3>
+                        <p class="objective-text">
+                            Full Stack Developer and AI/ML Engineer with a passion for building end-to-end systems — from crafting high-performance, 
+                            scalable web applications to designing and deploying intelligent machine learning models. I thrive at the intersection of 
+                            robust backend engineering, intuitive frontend experiences, and data-driven AI solutions that deliver real-world impact.
+                        </p>
+                    </div>
+                    
+                    <h3 class="about-subtitle">Who I Am</h3>
+                    <p class="about-text">
+                        Final year B.Tech Computer Engineering student at Vishwakarma Institute of Information Technology (VIIT), Pune 
+                        with a CGPA of 8.43/10. Specialized in full-stack development with deep expertise in AI/ML applications, 
+                        having built production-ready systems using React.js, Node.js, Python, FastAPI, and TensorFlow.
+                    </p>
+                    <p class="about-text">
+                        Proven track record in developing high-performance applications: achieved 87-92% accuracy in deepfake detection 
+                        using CNNs and CUDA-accelerated computing, optimized search latency by 3x using FAISS, and implemented 
+                        intelligent routing algorithms (Dijkstra's, A*) for urban navigation. Strong foundation in Data Structures, 
+                        Algorithms, System Design, and Cloud Computing, complemented by Cisco cybersecurity certifications.
+                    </p>
+                </div>
+                
+                <div class="about-cards-grid">
+                    <div class="info-card">
+                        <h4>Education</h4>
+                        <div class="experience-item">
+                            <div class="exp-date">2023 – 2027</div>
+                            <div class="exp-title">B.Tech in Computer Engineering</div>
+                            <div class="exp-company">Vishwakarma Institute of Information Technology (VIIT), Pune</div>
+                            <p class="exp-detail">CGPA: 8.43/10</p>
+                        </div>
+                        <div class="experience-item" style="margin-top: 1rem;">
+                            <div class="exp-date">2023</div>
+                            <div class="exp-title">Higher Secondary Certificate (HSC)</div>
+                            <div class="exp-company">Maharashtra State Board</div>
+                            <p class="exp-detail">Percentage: 76.83%</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4>Current Role</h4>
+                        <div class="experience-item">
+                            <div class="exp-date">July 2024 – Present</div>
+                            <div class="exp-title">Batch Representative (BR)</div>
+                            <div class="exp-company">VIIT, Pune</div>
+                            <ul class="exp-points">
+                                <li>Led coordination between faculty and 60+ students</li>
+                                <li>Managed academic communication and issue resolution</li>
+                                <li>Demonstrated leadership and organizational skills</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4>Languages</h4>
+                        <div class="language-tags">
+                            <span>English</span>
+                            <span>Hindi</span>
+                            <span>Marathi</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4>Interests</h4>
+                        <div class="interest-tags">
+                            <span>Software Development</span>
+                            <span>Machine Learning</span>
+                            <span>Problem Solving</span>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <span class="section-label">Expertise</span>
+            </div>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-description">A full-spectrum toolkit spanning frontend development, backend engineering, databases, and modern DevOps practices.</p>
+            
+            <div class="skills-grid-new">
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">💻</div>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">SQL</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">🌐</div>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">React.js</span>
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">Express.js</span>
+                        <span class="skill-badge">REST APIs</span>
+                        <span class="skill-badge">FastAPI</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">🤖</div>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">TensorFlow</span>
+                        <span class="skill-badge">PyTorch</span>
+                        <span class="skill-badge">Scikit-learn</span>
+                        <span class="skill-badge">OpenCV</span>
+                        <span class="skill-badge">NLP</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">🗄️</div>
+                        <h3>Core CS Concepts</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">Data Structures</span>
+                        <span class="skill-badge">Algorithms</span>
+                        <span class="skill-badge">OOPs</span>
+                        <span class="skill-badge">DBMS</span>
+                        <span class="skill-badge">Operating Systems</span>
+                        <span class="skill-badge">Software Engineering</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">🛠️</div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">Linux</span>
+                        <span class="skill-badge">Jupyter Notebook</span>
+                        <span class="skill-badge">VS Code</span>
+                        <span class="skill-badge">Postman</span>
+                        <span class="skill-badge">CUDA</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">🔒</div>
+                        <h3>Cybersecurity Tools</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">Shodan</span>
+                        <span class="skill-badge">Wireshark</span>
+                        <span class="skill-badge">Nmap</span>
+                        <span class="skill-badge">Metasploit</span>
+                        <span class="skill-badge">Burp Suite</span>
+                        <span class="skill-badge">Network Security</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-large">💡</div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags-new">
+                        <span class="skill-badge">Problem Solving</span>
+                        <span class="skill-badge">Teamwork</span>
+                        <span class="skill-badge">Communication</span>
+                        <span class="skill-badge">Leadership</span>
+                        <span class="skill-badge">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <span class="section-label">Work</span>
+            </div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-description">End-to-end web applications built for real-world deployment and user engagement.</p>
+            
+            <div class="projects-list">
+                <div class="project-item">
+                    <div class="project-header">
+                        <span class="project-number">PROJECT 01</span>
+                        <span class="project-badge">🚀 Latest</span>
+                    </div>
+                    <h3 class="project-title">ExpenseIQ – Full-Stack Personal Finance Tracker</h3>
+                    <div class="project-description">
+                        <p>Full-stack personal finance platform with real-time expense tracking and intelligent analytics dashboard.</p>
+                        <ul class="project-highlights">
+                            <li><strong>Built complete MERN-like stack:</strong> React.js frontend, FastAPI backend, MongoDB database</li>
+                            <li><strong>Real-time analytics:</strong> Interactive charts using Recharts for expense breakdown and trend analysis</li>
+                            <li><strong>RESTful API design:</strong> Implemented secure authentication and CRUD operations</li>
+                            <li><strong>Responsive UI:</strong> Mobile-first design for seamless cross-device experience</li>
+                        </ul>
+                        <div class="project-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Full Stack</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">4</span>
+                                <span class="stat-label">Weeks</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Features</span>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <span class="meta-tag">⏱️ Solo Project</span>
+                            <span class="meta-tag">📅 4 weeks</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>React.js</span>
+                        <span>FastAPI</span>
+                        <span>MongoDB</span>
+                        <span>REST APIs</span>
+                        <span>Recharts</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Yashtayade0/ExpenseIQ" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-header">
+                        <span class="project-number">PROJECT 02</span>
+                        <span class="project-badge">🎯 High Accuracy</span>
+                    </div>
+                    <h3 class="project-title">DeepGuard – Multimodal Deepfake Detection System</h3>
+                    <div class="project-description">
+                        <p>Advanced AI-powered deepfake detection system with multimodal analysis and hardware-accelerated inference.</p>
+                        <ul class="project-highlights">
+                            <li><strong>87-92% detection accuracy:</strong> Implemented CNNs for visual analysis, MFCCs for audio verification, and biometric consistency checks</li>
+                            <li><strong>GPU-accelerated training:</strong> Leveraged CUDA on NVIDIA RTX 4050 for 3x faster model training</li>
+                            <li><strong>60% faster inference:</strong> Optimized pipeline reduced detection time by 250ms (420ms → 170ms)</li>
+                            <li><strong>Production-ready API:</strong> FastAPI backend with scalable architecture for real-time processing</li>
+                        </ul>
+                        <div class="project-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">92%</span>
+                                <span class="stat-label">Accuracy</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3x</span>
+                                <span class="stat-label">Faster</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">60%</span>
+                                <span class="stat-label">Optimized</span>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <span class="meta-tag">⏱️ Team of 3</span>
+                            <span class="meta-tag">📅 8 weeks</span>
+                            <span class="meta-tag">🏆 SIH Participant</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>CUDA</span>
+                        <span>CNNs</span>
+                        <span>MFCCs</span>
+                        <span>REST APIs</span>
+                        <span>FastAPI</span>
+                        <span>Computer Vision</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Yashtayade0/Multimodal-Deepfake-Detection-with-Biometric-Consistency" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-header">
+                        <span class="project-number">PROJECT 03</span>
+                        <span class="project-badge">🗺️ Algorithms</span>
+                    </div>
+                    <h3 class="project-title">Project SafeRoute – Intelligent Urban Navigation System</h3>
+                    <div class="project-description">
+                        <p>Developed intelligent routing engine using Dijkstra's and A* pathfinding algorithms for optimal urban navigation, providing real-time route optimization based on distance, traffic patterns, and safety metrics.</p>
+                        <p>Implemented graph-based data structures and priority queues for efficient route computation, achieving sub-second response times for complex multi-node path calculations in dense urban networks.</p>
+                        <p>Designed scalable backend architecture with Python and FastAPI, enabling seamless integration with mapping services and real-time traffic data sources.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Dijkstra's Algorithm</span>
+                        <span>A* Algorithm</span>
+                        <span>Graph Theory</span>
+                        <span>Data Structures</span>
+                        <span>FastAPI</span>
+                        <span>REST APIs</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Yashtayade0" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-header">
+                        <span class="project-number">PROJECT 04</span>
+                    </div>
+                    <h3 class="project-title">IntelliHire Engine – Job Search Platform</h3>
+                    <div class="project-description">
+                        <p>Developed job search platform using Python, FastAPI, and FAISS, improving matching accuracy by 15% through intelligent algorithms and optimized search capabilities.</p>
+                        <p>Optimized backend workflows, reducing search latency from 420ms to 130ms, resulting in 3x faster job search experience and improved user satisfaction.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>FAISS</span>
+                        <span>Machine Learning</span>
+                        <span>REST APIs</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Yashtayade0/IntelliHire-Engine" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <span class="section-label">Recognition</span>
+            </div>
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <p class="section-description">Professional certifications and extracurricular involvement.</p>
+            
+            <h3 class="subsection-title">🎓 Certifications</h3>
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-icon">📊</div>
+                    <div class="achievement-content">
+                        <h3>Google Data Analytics</h3>
+                        <p>Coursera · Professional Certificate</p>
+                        <a href="https://www.coursera.org/account/accomplishments/specialization/AAOA4WDHR35Y" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">🌐</div>
+                    <div class="achievement-content">
+                        <h3>CCNA: Introduction to Networks</h3>
+                        <p>Cisco · Networking Fundamentals</p>
+                        <a href="https://www.credly.com/badges/38b1d8e6-41b7-46dd-91e2-22a42724b5a5/linked_in_profile" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">🔐</div>
+                    <div class="achievement-content">
+                        <h3>Junior Cybersecurity Analyst Career Path</h3>
+                        <p>Cisco · Security Certification</p>
+                        <a href="https://www.credly.com/badges/9567dffc-c63c-49ae-863f-c63f37f90c50/public_url" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">☁️</div>
+                    <div class="achievement-content">
+                        <h3>AWS Academy Graduate – Cloud Foundations</h3>
+                        <p>Amazon Web Services · Cloud Computing</p>
+                        <a href="https://www.credly.com/badges/9567dffc-c63c-49ae-863f-c63f37f90c50/public_url" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">©️</div>
+                    <div class="achievement-content">
+                        <h3>Registered Copyright Holder</h3>
+                        <p>Eventastic (Govt. of India, Cert. No. LD-2025010685)</p>
+                        <a href="https://drive.google.com/file/d/1NlwG9p38Ge8b3--63cu0vrizEs3ora56/view" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">🌟 Extracurricular Activities</h3>
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-icon">🏆</div>
+                    <div class="achievement-content">
+                        <h3>Smart India Hackathon (SIH)</h3>
+                        <p>Participated · Innovative Problem Solving</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">🚀</div>
+                    <div class="achievement-content">
+                        <h3>Odoo Hackathon</h3>
+                        <p>Participated · Collaborative Software Development</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">🔬</div>
+                    <div class="achievement-content">
+                        <h3>GMRT Educational Visit</h3>
+                        <p>Giant Metrewave Radio Telescope · Event Coordination</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">🩸</div>
+                    <div class="achievement-content">
+                        <h3>NSS Blood Donation Camp</h3>
+                        <p>Volunteered · Coordination & Donor Support</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item">
+                    <div class="achievement-icon">👨‍💼</div>
+                    <div class="achievement-content">
+                        <h3>Batch Representative</h3>
+                        <p>VIIT Pune · Leadership & Student Coordination</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Looking For Section -->
+    <section id="looking-for" class="looking-for">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <span class="section-label">Opportunities</span>
+            </div>
+            <h2 class="section-title">What I'm Looking For</h2>
+            <p class="section-description">Open to exciting opportunities that challenge me and allow me to make an impact.</p>
+            
+            <div class="opportunities-grid">
+                <div class="opportunity-card">
+                    <div class="opp-icon">💼</div>
+                    <h3>Full-Time Roles</h3>
+                    <p>Full Stack Developer, AI/ML Engineer, or Backend Developer positions starting May 2027</p>
+                    <ul class="opp-list">
+                        <li>Building scalable web applications</li>
+                        <li>Developing AI/ML solutions</li>
+                        <li>Working with modern tech stacks</li>
+                    </ul>
+                </div>
+                
+                <div class="opportunity-card">
+                    <div class="opp-icon">🚀</div>
+                    <h3>Internships</h3>
+                    <p>Summer 2026 internships in software development, AI/ML, or full-stack engineering</p>
+                    <ul class="opp-list">
+                        <li>Hands-on project experience</li>
+                        <li>Learning from industry experts</li>
+                        <li>Contributing to real products</li>
+                    </ul>
+                </div>
+                
+                <div class="opportunity-card">
+                    <div class="opp-icon">🤝</div>
+                    <h3>Collaborations</h3>
+                    <p>Open-source projects, hackathons, and innovative tech ventures</p>
+                    <ul class="opp-list">
+                        <li>Building impactful solutions</li>
+                        <li>Learning new technologies</li>
+                        <li>Networking with developers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <span class="section-label">Connect</span>
+            </div>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-description">Let's build something amazing together! I typically respond within 24 hours.</p>
+            
+            <div class="contact-content">
+                <div class="contact-methods" style="display:grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 700px; margin: 0 auto;">
+                    <a href="mailto:yashtayade09.official@gmail.com" class="contact-method" style="margin:0;">
+                        <i class="fas fa-envelope"></i>
+                        <span>yashtayade09.official@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yashtayade/" target="_blank" rel="noopener noreferrer" class="contact-method" style="margin:0;">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/yashtayade</span>
+                    </a>
+                    <a href="https://github.com/Yashtayade0" target="_blank" rel="noopener noreferrer" class="contact-method" style="margin:0;">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/Yashtayade0</span>
+                    </a>
+                    <a href="tel:+917249884061" class="contact-method" style="margin:0;">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 7249884061</span>
+                    </a>
+                </div>
+                <div style="display:flex; justify-content:center; margin-top: 1.5rem;">
+                    <a href="Yash_Tayade.pdf" download class="contact-method contact-method-resume" style="width: 100%; max-width: 700px; margin: 0;">
+                        <i class="fas fa-file-download"></i>
+                        <span>Download Resume</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Yash Tayade. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
